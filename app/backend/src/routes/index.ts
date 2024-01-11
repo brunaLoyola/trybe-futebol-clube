@@ -1,0 +1,14 @@
+import { Router } from 'express';
+import teamsRouter from './teams.routes';
+import loginRouter from './login.routes';
+import matchesRouter from './match.routes';
+import leaderboardRouter from './leader.routes';
+
+const router = Router();
+
+router.use('/teams', teamsRouter);
+router.use('/login', loginRouter);
+router.use('/matches', matchesRouter);
+router.use('/leaderboard', leaderboardRouter);
+
+export default router;

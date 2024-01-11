@@ -1,6 +1,6 @@
-import { Options } from 'sequelize';
+import * as sequelize from 'sequelize';
 
-const config: Options = {
+const config: sequelize.Options = {
   username: process.env.DB_USER || 'root',
   password: process.env.DB_PASS || '123456',
   database: 'TRYBE_FUTEBOL_CLUBE',
